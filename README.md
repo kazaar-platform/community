@@ -13,6 +13,8 @@
 <p align="center">
   <a href="https://developer.kazaar.com"><b>📚 Developer Hub</b></a>
   &nbsp;·&nbsp;
+  <a href="https://github.com/kazaar-platform/discussions"><b>💬 Discussions</b></a>
+  &nbsp;·&nbsp;
   <a href="https://support.kazaar.com"><b>🛟 Customer support</b></a>
 </p>
 
@@ -25,6 +27,15 @@ It is a space **reserved for developers** who build with Kazaar or integrate the
 > The **[Kazaar Developer Hub][hub]** is the reference documentation for the Kazaar API.
 > Check it first: it is the best place to learn how to integrate with Kazaar, and your answer may already be there.
 > Access to the Hub is protected by an access code.
+
+## ✉️ Contact the Kazaar dev team
+
+> [!NOTE]
+> **GitHub Discussions is the only channel for writing to the Kazaar development team.**
+> 👉 **[github.com/kazaar-platform/discussions][discussions]**
+>
+> Open a discussion there for technical questions, feedback or ideas about the API and integrations.
+> Please don't reach out to the developers through other channels: answers given here benefit the whole community.
 
 > [!IMPORTANT]
 > **Have a question about using Kazaar?** Orders, catalog, accounts, access, billing… These topics are not handled here.
@@ -65,4 +76,5 @@ Be courteous, kind and constructive. Off-topic, promotional or disrespectful pos
 <sub>Maintained by the Kazaar tech team · Thanks for keeping this community alive! 🚀</sub>
 
 [hub]: https://developer.kazaar.com
+[discussions]: https://github.com/kazaar-platform/discussions
 [support]: https://support.kazaar.com
